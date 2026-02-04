@@ -2,6 +2,24 @@
 Code and Database Repository for our paper titled "Robust Dynamic Facial Expression Recognition Using Discriminative Features from LBP and RPCA with Deep Temporal Models," published in the journal **Scientific Reports**
 ## Dynamic *Navarasas* Database
 We have uploaded the *Navarasas* dataset in zip format. The dataset here is uploaded as video files itself. For more detailed dataset please contact corresponding author Dr. Aparna Mohanty at [aparnamhnty@gmail.com]
+
+Table 1. YouTube Video Sources and Emotion-wise Temporal Segments
+
+| YouTube URL | Emotion (Rasa) | Timestamp(s) / Description} |
+| --- | --- |--- |
+| https://www.youtube.com/watch?v=vzy1itbPJGk | All Navarasas | From 1:45 seconds onwards, audio narration explicitly announces each Navarasa |
+| https://www.youtube.com/watch?v=1uIan6u3UrQ | All Navarasas | Audio narration explicitly announces and explains each Navarasa  |
+| https://www.youtube.com/watch?v=sSdMUaF3-18 | All Navarasas | Audio narration explicitly announces and explains each Navarasa |
+| https://www.youtube.com/watch?v=BzSnQSDfYfg | All Navarasas | Audio narration explicitly announces and explains each Navarasa |
+| https://www.youtube.com/shorts/tfh-lAB-D3g | All Navarasas | Short-format video with narrated Navarasa explanations |
+| https://www.youtube.com/shorts/5EX57BVUFis | All Navarasas | Short-format video with narrated Navarasa explanations |
+| https://www.youtube.com/watch?v=a67owcFlZoI | All Navarasas | Voice-guided explanation of each Navarasa at regular intervals |
+| https://www.youtube.com/watch?v=Rne2xXCzEmA | All Navarasas | Voice-guided explanation of each Navarasa at regular intervals |
+| https://www.youtube.com/watch?v=H6sNM-1mV3I | All Navarasas | All annotations are provided in the video |
+| https://www.youtube.com/watch?v=yGV6w3a_yLQ | All Navarasas | All annotations are available in the video |
+
+  
+
 ## Method
 This repository provides the algorithms for dynamic facial expression recognition proposed in the paper titled **"Robust Dynamic Facial Expression Recognition Using Discriminative Features from LBP and RPCA with Deep Temporal Models."** 
 We propose to utilize local binary patterns (LBP) and robust principal component analysis (RPCA). We train four different CNNs namely, VGG16, GoogLeNet, ResNet-50, and TResNet over the LBP feature maps and sparse matrices obtained by robust PCA using image
